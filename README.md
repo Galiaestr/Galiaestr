@@ -7,8 +7,7 @@
 
 ## 🚀 Tecnologías
 - Python, JavaScript, HTML, CSS  
-- Git, GitHub Pages  
-- Frameworks: React, Vue  
+- Git, GitHub Pages   
 
 ---
 
