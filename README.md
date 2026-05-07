@@ -1,16 +1,27 @@
-## Hi there 👋
+# 👋 Hola, soy Galicia
 
-<!--
-**Galiaestr/Galiaestr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📍 Huamantla, Tlaxcala, México  
+🔹 Desarrollador de software modular para PYMES, gobierno y academia  
+🔹 Documentador técnico y modelador matemático aplicado a ingeniería  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tecnologías
+- Python, JavaScript, HTML, CSS  
+- Git, GitHub Pages, LaTeX  
+- Frameworks: React, Vue  
+
+---
+
+## 📂 Repositorios destacados
+- [DOM](https://github.com/Galiaestr/DOM) – Ejercicios de manipulación del DOM en JavaScript  
+- [SCI](https://github.com/Galiaestr/SCI) – Proyecto académico modular  
+- [BucketSort](https://github.com/Galiaestr/BucketSort) – Algoritmo de ordenamiento implementado en Python  
+- [FundamentosJS](https://github.com/Galiaestr/FundamentosJS) – Ejercicios básicos de JavaScript  
+
+---
+
+## 📊 Estadísticas
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=Galiaestr&show_icons=true&theme=radical)
+
+---
