@@ -1,6 +1,6 @@
 # 👋 Hola, soy Galicia
  
-🔹 Desarrollador de software modular para PYMES, gobierno y academia  
+🔹 Desarrollador de software  
  
 
 ---
